@@ -1,0 +1,19 @@
+{
+  "name": "socratic-cb-wizard",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @socratic-wizard/core && npm run build -w @socratic-wizard/react && npm run build -w @socratic-wizard/dev-shell",
+    "dev": "npm run dev -w @socratic-wizard/dev-shell",
+    "test": "npm run test -w @socratic-wizard/core && npm run test -w @socratic-wizard/react",
+    "typecheck": "npm run typecheck -w @socratic-wizard/core && npm run typecheck -w @socratic-wizard/react"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
